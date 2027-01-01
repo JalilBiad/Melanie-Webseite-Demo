@@ -1,0 +1,5 @@
+# Netlify zeigt die fertige Website aus dem Ordner demo/ (nichts zu bauen).
+# Alter Stand (Demo vom Juli 2026): diese Datei löschen, dann baut Netlify wieder wie vorher.
+[build]
+  command = "echo Fertige Seite aus demo/"
+  publish = "demo"
